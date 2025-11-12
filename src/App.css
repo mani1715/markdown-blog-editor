@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.editor-preview {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.editor, .preview {
+  width: 48%;
+  min-width: 300px;
+  height: 70vh;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+.editor {
+  resize: none;
+}
+
+.preview {
+  text-align: left;
+}
+
+.preview h1 {
+  font-size: 2rem;
+  color: #222;
+}
+
+.preview h2 {
+  color: #444;
+}
+
+.preview p {
+  line-height: 1.5;
+}
